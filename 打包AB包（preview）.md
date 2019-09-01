@@ -5,7 +5,7 @@
 * Export Path:默认`Assets/StreamingAssets`（目前只支持这个路径QwQ）
 * All Prefab Paths:预制体导出路径。
 * All AB File Dir:所有需要打包资源的路径，Name表示打包后的包名，Path是路径
-** 例:`Name:shaders` `Assets/Shaders`
+  * 例:`Name:shaders` `Assets/Shaders`
 * 填写完毕后，依次点击`Breakdawn` `构建 Asset Bundle`
 * 等待，可以去泡一杯茶
 * 然后就能看到Export Path下出现了很多文件
