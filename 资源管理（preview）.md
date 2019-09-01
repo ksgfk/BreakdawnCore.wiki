@@ -18,5 +18,8 @@
 * 参数isCache：是否缓存资源，若传入false会直接销毁资源
 ## 注意事项
 * 异步资源加载返回的是加载请求，可以调用`AsyncAssetRequest::IsDone`和`AsyncAssetRequest::Progress`查看加载进度，如果未加载完成就调用了`AsyncAssetRequest::GetAsset()`，啥都不会发生
+## 例子
+[GameStart](https://github.com/ksgfk/BreakdawnCore/blob/master/Assets/Scripts/GameStart.cs)
+[AsyncTest](https://github.com/ksgfk/BreakdawnCore/blob/master/Assets/Scripts/AsyncTest.cs)
 ## 源码位置
 [Resource](https://github.com/ksgfk/BreakdawnCore/tree/master/Assets/Plugins/Breakdawn.Unity/Resource)
